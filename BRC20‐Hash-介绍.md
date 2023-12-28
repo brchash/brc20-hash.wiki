@@ -18,7 +18,7 @@
 
 ## Hash 社区
 推特：https://twitter.com/Hash_brc20
-
+![Hash_brc20](https://pbs.twimg.com/media/Fy44jaIacAECyw6?format=jpg&name=4096x4096)
 ## Hash 产品
 ### Hash 跨链桥
 * 通过在 BRC 和 ERC 之间建立桥梁，HASH 项目旨在为 BRC 项目高效的筹集资金，并将这些资金注入到 ERC 网络上的 BRC 代币流动性池中。
@@ -27,3 +27,6 @@
 
 * ERC 网络拥有一个成熟的市场，提供去中心化交易所和可用于 ERC-20 代币的流动性池，这可以显著增强 BRC 代币的交易量和流动性。
 
+![Hash_brc20](https://pbs.twimg.com/media/FykTV61agAIS4Et?format=png&name=large)
+
+![Hash_brc20](https://pbs.twimg.com/media/F0gRmkqacAACKIg?format=png&name=large)
