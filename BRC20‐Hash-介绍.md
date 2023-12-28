@@ -33,6 +33,8 @@
 
 * ERC 网络拥有一个成熟的市场，提供去中心化交易所和可用于 ERC-20 代币的流动性池，这可以显著增强 BRC 代币的交易量和流动性。
 
+让 Hashvolution 开始！作为代币名称 "HASH" 代表区块链技术的关键组成部分，我们的目标是通过成为 BRC 和 ERC 之间的桥梁/港口，引领并振兴 BRC。
+
 ![Hash_brc20](https://pbs.twimg.com/media/FykTV61agAIS4Et?format=png&name=large)
 
 ![Hash_brc20](https://pbs.twimg.com/media/F0gRmkqacAACKIg?format=png&name=large)
