@@ -21,19 +21,20 @@
 
 2. 在 BRC 中，代币的功能类似于非同质化代币（NFTs），只能通过具有固定价格的市场进行出售。不幸的是，UNISAT 仅提供上市功能。因此，缺乏炒作或需求的代币不会有交易活动。
 
+**嗨，朋友们！一起来赋能吧！**
 
 ## Hash 社区
 推特：https://twitter.com/Hash_brc20
 ![Hash_brc20](https://pbs.twimg.com/media/Fy44jaIacAECyw6?format=jpg&name=4096x4096)
 ## Hash 产品
 ### Hash 跨链桥
+开始吧～ Hashvolution！作为代币名称 "HASH" 代表区块链技术的关键组成部分，我们的目标是通过成为 BRC 和 ERC 之间的桥梁/端口，引领并振兴 BRC。
+
 * 通过在 BRC 和 ERC 之间建立桥梁，HASH 项目旨在为 BRC 项目高效的筹集资金，并将这些资金注入到 ERC 网络上的 BRC 代币流动性池中。
 
 * 通过 Hash 桥梁，BRC 项目将能够充分利用以太坊网络所提供的优势，特别是在流动性基础设施方面。
 
 * ERC 网络拥有一个成熟的市场，提供去中心化交易所和可用于 ERC-20 代币的流动性池，这可以显著增强 BRC 代币的交易量和流动性。
-
-让 Hashvolution 开始！作为代币名称 "HASH" 代表区块链技术的关键组成部分，我们的目标是通过成为 BRC 和 ERC 之间的桥梁/港口，引领并振兴 BRC。
 
 ![Hash_brc20](https://pbs.twimg.com/media/FykTV61agAIS4Et?format=png&name=large)
 
